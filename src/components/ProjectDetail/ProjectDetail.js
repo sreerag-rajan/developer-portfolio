@@ -65,6 +65,11 @@ const ProjectDetail = () => {
             {project.category}
           </p>
         )}
+        {project.status && (
+          <p className="projectCategory" style={{ color: theme.tertiary }}>
+            Status: {project.status}
+          </p>
+        )}
 
         <div className="heroActions">
           {project.demo && (
@@ -150,6 +155,13 @@ const ProjectDetail = () => {
             <section className="section">
               <h2 style={{ color: theme.primary }}>Impact</h2>
               <p className="projectDescription">{project.impact}</p>
+            </section>
+          )}
+
+          {project.note && (
+            <section className="section">
+              <h2 style={{ color: theme.primary }}>Project Notes</h2>
+              <p className="projectDescription">{project.note}</p>
             </section>
           )}
 

@@ -60,6 +60,21 @@
     z-index: 1;
 }
 
+.project--status {
+    align-self: flex-start;
+    max-width: calc(100% - 1rem);
+    padding: 0.55rem 0.8rem;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 999px;
+    color: #fff;
+    background: rgba(14, 20, 30, 0.78);
+    font-family: var(--primaryFont);
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.2;
+    backdrop-filter: blur(8px);
+}
+
 .projectContent > h2 {
     font-family: var(--primaryFont);
     font-style: normal;

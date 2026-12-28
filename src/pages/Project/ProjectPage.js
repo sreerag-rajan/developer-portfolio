@@ -165,6 +165,7 @@ function ProjectPage() {
                                 demoLabel={project.demoLabel}
                                 image={project.image} 
                                 slug={project.slug}
+                                status={project.status}
                             />
                         ))}
                    </Grid>

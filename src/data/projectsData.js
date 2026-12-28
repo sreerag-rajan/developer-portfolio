@@ -1,5 +1,125 @@
 export const projectsData = [
   {
+    id: 15,
+    projectName: "DealPulse — Offer Discovery & Comparison",
+    projectDesc: "Browse product offers with source links and recorded check times, so shoppers can inspect where an offer came from.",
+    overview: "DealPulse brings product discovery and offer comparison into one web app. Offer records include retailer or business sources and the time they were checked.",
+    problem: "Offers are spread across stores and channels, and shoppers need enough context to evaluate a listing before visiting its source.",
+    solution: "Built a product discovery experience that presents offer observations with source links and check times.",
+    features: ["Browse product offers", "Compare offer details", "Open the original source", "See when an offer was checked"],
+    featuresLabel: "Available features",
+    note: "Offer details are observations and may change. Availability and prices should be confirmed with the source before purchase.",
+    tags: ["Product Discovery", "Price Comparison", "Web Application"],
+    demo: "https://dealpulse.nestcraftsol.com",
+    demoLabel: "Live project",
+    image: "/images/projects/dealpulse-live.webp",
+    slug: "dealpulse-offer-discovery",
+    category: "Product Discovery",
+    type: "Nestcraft Solutions · Live",
+    status: "Live"
+  },
+  {
+    id: 16,
+    projectName: "Tripverse — Travel Discovery & Planning",
+    projectDesc: "A Pakistan travel discovery and itinerary planning app with destination guides and explicit budget estimates.",
+    overview: "Tripverse helps travelers explore destination guides and build editable itineraries. Missing or unverified prices stay clearly identified in budget comparisons.",
+    problem: "Planning a trip means gathering destination ideas, activities, stays, and costs from separate sources, while some local information may be incomplete.",
+    solution: "Created a travel guide and planner that combines a local destination catalog with editable itinerary and budget views.",
+    features: ["Explore destination guides", "Build and edit day-by-day itineraries", "Save accommodation and stay estimates", "Review budget totals while planning"],
+    featuresLabel: "Available features",
+    note: "Some local guide entries and prices remain incomplete or unverified.",
+    tags: ["React", "Node.js", "MongoDB", "Google Places APIs"],
+    demo: "https://tripverse.nestcraftsol.com",
+    demoLabel: "Live project",
+    image: "/images/projects/tripverse-live.webp",
+    slug: "tripverse-travel-planner",
+    category: "Travel & Planning",
+    type: "Nestcraft Solutions · Live",
+    status: "Live · content in progress"
+  },
+  {
+    id: 7,
+    projectName: "Finora — Personal & Freelance Finance",
+    projectDesc: "A finance workspace for personal cash flow and freelance accounts, budgets, clients, and invoices.",
+    overview: "Finora separates personal and freelance finance into workspaces, with balances and activity organized by account and currency.",
+    problem: "Personal spending and freelance income often need different views, while freelancers also need a practical place to track clients, invoices, and budgets.",
+    solution: "Built a multi-workspace finance app with account transactions, budget tracking, recurring transaction templates, and invoice-to-income workflows.",
+    features: ["Personal and freelance workspaces", "Accounts, balances, and transactions", "Budgets by month and category", "Recurring transaction templates", "Freelance clients and invoices"],
+    featuresLabel: "Available features",
+    tags: ["Next.js", "TypeScript", "MongoDB", "Personal Finance", "Freelance Tools"],
+    demo: "https://finora-staging.nestcraftsol.com",
+    demoLabel: "Open staging",
+    image: "/images/projects/finora-live.webp",
+    slug: "finora-personal-freelance-finance",
+    category: "Financial Technology",
+    type: "Nestcraft Solutions · Staging; account required",
+    status: "Staging · sign-in required"
+  },
+  {
+    id: 17,
+    projectName: "CareerPilot — Job Search Workspace",
+    projectDesc: "A private job-search workspace for tracking roles, reviewing CV details, checking ATS readiness, and preparing tailored CV versions.",
+    overview: "CareerPilot keeps job applications and CV preparation in one workspace. Users review profile details and generated CV versions before using them.",
+    problem: "Managing applications and adapting a CV for each role can become fragmented, while automated matching needs clear user review.",
+    solution: "Built a job tracker with CV upload and editing, readiness feedback, tailored CV version review, and export options.",
+    features: ["Track job applications", "Upload and review CV details", "See matched, missing, and weak skills", "Prepare tailored CV versions for review", "Export reviewed CVs"],
+    featuresLabel: "Available features",
+    note: "CareerPilot prepares materials for user review and does not auto-apply.",
+    tags: ["React", "Symfony", "Python FastAPI", "PostgreSQL", "Redis"],
+    demo: "https://careerpilot.nestcraftsol.com",
+    demoLabel: "Open project",
+    image: "/images/projects/careerpilot-live.webp",
+    slug: "careerpilot-job-search-workspace",
+    category: "Career Technology",
+    type: "Nestcraft Solutions · Account required",
+    status: "Live · sign-in required"
+  },
+  {
+    id: 18,
+    projectName: "Nestcraft Business Suite — Operations Platform",
+    projectDesc: "A modular business operations platform for wholesale, retail, restaurant, and medical shop workflows.",
+    overview: "A private product build bringing inventory, sales, returns, and location-aware stock into configurable business variants.",
+    solution: "Developed variant-specific workflows for wholesale, small retail, restaurant, and medical shop use, with shared foundations for locations and inventory.",
+    features: ["Business variants for different workflows", "Location-aware inventory and transfers", "Retail checkout and returns", "Restaurant menu and kitchen ticket flows", "Medical inventory batches and expiry handling"],
+    featuresLabel: "Implemented product areas",
+    tags: ["React", "Node.js", "SQLite", "PostgreSQL", "Business Software"],
+    slug: "nestcraft-business-suite",
+    category: "Business Applications",
+    type: "Nestcraft Solutions · Private product build",
+    status: "In development · private"
+  },
+  {
+    id: 19,
+    projectName: "ChatCraft AI — WhatsApp Lead Assistant",
+    projectDesc: "A WhatsApp-first conversation assistant being developed for the Aabroo customer-support pilot.",
+    overview: "ChatCraft AI handles inbound WhatsApp messages, keeps delivery status records, and prepares replies for human review in the pilot workflow.",
+    solution: "Built a staging foundation for webhook-based message intake, conversation records, delivery status tracking, and human-reviewed reply drafts.",
+    features: ["WhatsApp webhook intake", "Inbound conversation records", "Message delivery status tracking", "Reply drafts held for human review"],
+    featuresLabel: "Pilot capabilities",
+    note: "Customer auto-replies remain disabled or held for human review. The staging system has no public customer demo.",
+    tags: ["Node.js", "PostgreSQL", "pgvector", "Ollama", "WhatsApp Cloud API"],
+    slug: "chatcraft-ai-whatsapp-assistant",
+    category: "AI & Messaging",
+    type: "Aabroo pilot · Private staging",
+    status: "Private staging · human review"
+  },
+  {
+    id: 20,
+    projectName: "CommitteeMate — Savings Committee Organizer",
+    projectDesc: "An offline-first mobile organizer for rotating savings committees, commonly known as BCs or ROSCAs.",
+    overview: "CommitteeMate helps organizers keep committee details and planned payout information accessible on a mobile device.",
+    solution: "Developing a local-first mobile app with committee records and planned payout tracking. The app does not transfer or hold money.",
+    features: ["Organize committee records", "Track planned payout order and dates", "Work with locally stored information"],
+    featuresLabel: "Planned product areas",
+    note: "A development build is available; production release preparation remains in progress. Planned payouts are not completed transfers.",
+    tags: ["Expo", "React Native", "SQLite", "Mobile Applications"],
+    slug: "committeemate-mobile-organizer",
+    category: "Mobile Applications",
+    type: "Nestcraft Solutions · In development",
+    status: "In development"
+  },
+
+  {
     id: 5,
     projectName: "Zimmo - Real Estate Data Quality Platform",
     projectDesc:
@@ -154,46 +274,6 @@ export const projectsData = [
       "https://dl.dropboxusercontent.com/scl/fi/3xcottleevsiw73hzp4z7/newshub.png?rlkey=0hxqltp226k7gr7ggca3fy77i&st=3qictupl&dl=0",
     slug: "newshub-ai-news-platform",
     category: "AI & Machine Learning"
-  },
-
-  {
-    id: 7,
-    projectName: "Finora - Freelance Marketplace Platform",
-    projectDesc:
-      "A feature-rich freelance marketplace with secure payments, live messaging, and advanced bidding system.",
-    overview:
-      "Finora connects clients and freelancers with a secure escrow system, bidding, and real-time collaboration features designed to improve trust and delivery.",
-    problem:
-      "Freelancers and clients needed transparent escrow management and simpler dispute workflows.",
-    solution:
-      "Built a multi-tenant platform with Stripe escrow, real-time chat, milestones, and a rating system for accountability.",
-    features: [
-      "Stripe escrow & payout flows",
-      "Real-time chat + notifications",
-      "Milestones, bids, and dispute resolution",
-      "Search and filtering for freelancers"
-    ],
-    impact:
-      "Onboarded 120+ freelancers and facilitated $25K+ in transactions in the first quarter after launch.",
-    techStack: {
-      frontend: "Next.js",
-      backend: "Nest.js (Node.js)",
-      database: "MongoDB",
-      payments: "Stripe API, Webhooks"
-    },
-    tags: [
-      "Next.js",
-      "Nest.js",
-      "MongoDB",
-      "Stripe",
-      "Real-time Chat",
-      "Escrow System"
-    ],
-    demo: "https://finora.waqarlabs.online",
-    image:
-      "https://dl.dropboxusercontent.com/scl/fi/remrnivyx4npm0xrpsgj1/finora.png?rlkey=e0fb9xyi7h9vsm64j8ppuuik0&st=gpue03pr&dl=0",
-    slug: "finora-freelance-marketplace",
-    category: "E-commerce & Marketplaces"
   },
 
   {

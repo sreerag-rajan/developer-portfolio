@@ -24,6 +24,14 @@
     font-family: var(--primaryFont);
 }
 
+.projects--header p {
+    max-width: 650px;
+    margin: -1.5rem auto 2rem;
+    text-align: center;
+    font-family: var(--primaryFont);
+    line-height: 1.6;
+}
+
 .projects--body {
     width: 100%;
     display: flex;

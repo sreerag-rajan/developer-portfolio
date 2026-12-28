@@ -7,7 +7,7 @@ import { useHistory } from 'react-router-dom';
 import placeholder from '../../../assets/png/placeholder.png';
 import './SingleProject.css';
 
-function SingleProject({ id, name, desc, tags, code, demo, demoLabel = 'Live demo', image, theme, slug }) {
+function SingleProject({ id, name, desc, tags, code, demo, demoLabel = 'Live demo', image, theme, slug, status }) {
     const history = useHistory();
     
     const useStyles = makeStyles((t) => ({
@@ -78,6 +78,7 @@ function SingleProject({ id, name, desc, tags, code, demo, demoLabel = 'Live dem
                     }}
                 >
                     <div className='projectContent'>
+                        {status && <span className='project--status'>{status}</span>}
                         <div className='project--showcaseBtn' onClick={handleLinkClick}>
                             {demo && <a
                                 href={demo}

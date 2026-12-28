@@ -3,7 +3,7 @@ import resume from '../assets/pdf/resume.pdf'
 export const headerData = {
     name: 'Muhammad Waqar Irshad',
     title: 'Senior Backend & Full-Stack Engineer',
-    description: 'I build backend applications, APIs, and automated data pipelines with PHP, Symfony, Laravel, Python, and Scrapy. Based in Pakistan, open to international remote opportunities.',
+    description: 'I build backend systems, APIs, data pipelines, and product applications with PHP, Symfony, Laravel, Python, and modern JavaScript. I also build and ship products through Nestcraft Solutions.',
     image: '/waqar.png',
     resumePdf: resume,
     

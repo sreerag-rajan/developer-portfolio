@@ -48,7 +48,10 @@ function Projects() {
             {projectsData.length > 0 && (
                 <div className="projects" id="projects" style={{backgroundColor: theme.secondary}}>
                     <div className="projects--header">
-                        <h1 style={{color: theme.primary}}>Selected Work</h1>
+                        <div>
+                            <h1 style={{color: theme.primary}}>Selected Work</h1>
+                            <p style={{color: theme.tertiary}}>Live products and selected engineering work, with project status made clear.</p>
+                        </div>
                     </div>
                     <div className="projects--body">
                         <div className="projects--bodyContainer">
@@ -65,6 +68,7 @@ function Projects() {
                                     demoLabel={project.demoLabel}
                                     image={project.image}
                                     slug={project.slug}
+                                    status={project.status}
                                 />
                             ))}
                         </div> 
