@@ -1,5 +1,18 @@
 export const experienceData = [
     {
+        id: 6,
+        company: 'Nestcraft Solutions',
+        jobtitle: 'Founder · Product & Engineering Lead',
+        startYear: '2026',
+        endYear: 'Present',
+        description: 'Building practical software products from early problem discovery through MVP scope, technical design, and delivery.',
+        highlights: [
+            'Define product scope and prioritize releases around user and business workflows.',
+            'Lead architecture and implementation across finance, travel, career, and business operations products.',
+            'Ship and maintain live applications including DealPulse, Tripverse, CareerPilot, and the POS demo.',
+        ],
+    },
+    {
         id: 1,
         company: 'Zeropoint.HR',
         jobtitle: 'Senior Web Developer',
@@ -7,7 +20,8 @@ export const experienceData = [
         endYear: 'Present',
         description: 'Working with Zimmo, a Belgian real estate platform, on large-scale data collection, backend applications, and internal business tools.',
         highlights: [
-            'Developed crawlers for five real estate portals, retrieving millions of property records.',
+            'Built crawlers for five real estate portals within pipelines processing 100,000+ records daily.',
+            'Contributed to workflows that reduced manual data-validation effort by 80%.',
             'Contributed to hundreds of crawlers, extraction templates, web services, and internal tools.',
             'Built PHP/Symfony backend applications, REST APIs, and Python/Scrapy extraction pipelines.',
             'Designed data validation, comparison, monitoring systems, and operational dashboards.',

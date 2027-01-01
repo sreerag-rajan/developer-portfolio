@@ -13,7 +13,7 @@ function ProjectDetail() {
     if (!project) {
         return (
             <div className="portfolio-page portfolio-project-detail-page">
-                <header className="portfolio-nav"><div className="portfolio-wrap portfolio-nav-inner"><Link className="portfolio-brand" to="/"><span className="portfolio-brand-mark">W</span><span>Waqar Irshad<span className="portfolio-brand-dot">.</span></span></Link><Link className="portfolio-nav-cta" to="/projects">All projects <span aria-hidden="true">↗</span></Link></div></header>
+                <header className="portfolio-nav"><div className="portfolio-wrap portfolio-nav-inner"><Link className="portfolio-brand" to="/"><span className="portfolio-brand-mark" aria-hidden="true" /><span>Waqar Irshad<span className="portfolio-brand-dot">.</span></span></Link><Link className="portfolio-nav-cta" to="/projects">All projects <span aria-hidden="true">↗</span></Link></div></header>
                 <main className="portfolio-wrap portfolio-project-not-found"><div className="portfolio-kicker">Project / unavailable</div><h1>This project page could not be found.</h1><p>The link may have changed. Browse the project list to find the current page.</p><Link className="portfolio-button is-primary" to="/projects">Browse all projects <span aria-hidden="true">→</span></Link></main>
             </div>
         );
@@ -26,6 +26,26 @@ function ProjectDetail() {
     const recommendations = relatedProjects.length > 0
         ? relatedProjects
         : projectsData.filter((item) => item.slug !== project.slug).slice(0, 3);
+    const projectSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'CreativeWork',
+        name: project.projectName,
+        description: project.projectDesc,
+        url: `${headerData.siteUrl}/projects/${project.slug}`,
+        ...(screenshot ? { image: new URL(project.image, headerData.siteUrl).href } : {}),
+        ...(project.category ? { genre: project.category } : {}),
+        ...(project.tags && project.tags.length ? { keywords: project.tags.join(', ') } : {}),
+        creator: {
+            '@type': 'Person',
+            name: headerData.name,
+            url: headerData.siteUrl,
+        },
+        isPartOf: {
+            '@type': 'WebSite',
+            name: `${headerData.name} Portfolio`,
+            url: headerData.siteUrl,
+        },
+    };
 
     return (
         <div className="portfolio-page portfolio-project-detail-page">
@@ -34,10 +54,11 @@ function ProjectDetail() {
                 description={project.projectDesc}
                 url={`${headerData.siteUrl}/projects/${project.slug}`}
                 image={screenshot ? project.image : headerData.image}
+                structuredData={projectSchema}
             />
             <header className="portfolio-nav">
                 <div className="portfolio-wrap portfolio-nav-inner">
-                    <Link className="portfolio-brand" to="/" aria-label="Waqar Irshad home"><span className="portfolio-brand-mark">W</span><span>Waqar Irshad<span className="portfolio-brand-dot">.</span></span></Link>
+                    <Link className="portfolio-brand" to="/" aria-label="Waqar Irshad home"><span className="portfolio-brand-mark" aria-hidden="true" /><span>Waqar Irshad<span className="portfolio-brand-dot">.</span></span></Link>
                     <nav className="portfolio-detail-nav" aria-label="Project navigation">
                         <a href="/#work">Selected work</a>
                         <Link to="/projects">All projects</Link>
@@ -73,13 +94,14 @@ function ProjectDetail() {
                 </section>
 
                 <div className="portfolio-wrap portfolio-detail-content">
-                    {(project.overview || project.problem || project.solution) && (
+                    {(project.overview || project.problem || project.constraint || project.solution) && (
                         <section className="portfolio-detail-section">
-                            <div className="portfolio-kicker">Project overview</div>
+                            <div className="portfolio-kicker">Case study / 01</div>
                             {project.overview && <div className="portfolio-detail-overview"><h2>What it does</h2><p>{project.overview}</p></div>}
                             <div className="portfolio-detail-columns">
-                                {project.problem && <article><h3>The challenge</h3><p>{project.problem}</p></article>}
-                                {project.solution && <article><h3>My approach</h3><p>{project.solution}</p></article>}
+                                <article><h3>Problem</h3><p>{project.problem || project.projectDesc}</p></article>
+                                <article><h3>Constraint</h3><p>{project.constraint || project.note || 'Project-specific implementation details are limited to the scope shared here.'}</p></article>
+                                <article><h3>Solution</h3><p>{project.solution || project.overview || project.projectDesc}</p></article>
                             </div>
                         </section>
                     )}
@@ -92,11 +114,11 @@ function ProjectDetail() {
                         </section>
                     )}
 
-                    {project.impact && (
+                    {(project.impact || project.status) && (
                         <section className="portfolio-detail-section">
                             <div className="portfolio-kicker">Outcome / 02</div>
                             <h2>Outcome</h2>
-                            <p className="portfolio-detail-copy">{project.impact}</p>
+                            <p className="portfolio-detail-copy">{project.impact || `Project status: ${project.status}.`}</p>
                         </section>
                     )}
 
@@ -108,6 +130,7 @@ function ProjectDetail() {
                         <section className="portfolio-detail-section">
                             <div className="portfolio-kicker">Implementation / 03</div>
                             <h2>Tools and technologies</h2>
+                            {project.techStack && <div className="portfolio-detail-stack">{Object.entries(project.techStack).map(([area, value]) => <p key={area}><strong>{area}</strong><span>{value}</span></p>)}</div>}
                             <div className="portfolio-detail-tags">{project.tags.map((tag) => <span className="portfolio-tag" key={tag}>{tag}</span>)}</div>
                         </section>
                     )}

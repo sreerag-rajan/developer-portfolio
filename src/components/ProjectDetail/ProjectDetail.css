@@ -32,6 +32,9 @@
 .portfolio-detail-note { margin-top: 28px; padding: 18px 20px; border-left: 2px solid var(--portfolio-lime); background: #c6f27709; }
 .portfolio-detail-note p { margin-top: 5px; font-size: 12px; }
 .portfolio-detail-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.portfolio-detail-stack { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 20px; }
+.portfolio-detail-stack p { display: flex; gap: 10px; margin: 0; padding: 11px 13px; border: 1px solid var(--portfolio-line); border-radius: 5px; color: #aab0a6; background: var(--portfolio-panel); font-size: 12px; }
+.portfolio-detail-stack strong { min-width: 72px; color: var(--portfolio-lime); text-transform: capitalize; }
 .portfolio-related-section { padding: 65px 0 75px; border-top: 1px solid #ffffff0d; }
 .portfolio-related-section .portfolio-section-head { align-items: end; }
 .portfolio-related-all { color: var(--portfolio-muted); font-size: 12px; transition: color .2s ease; }
@@ -52,7 +55,7 @@
     .portfolio-detail-art { min-height: 150px; margin-top: 30px; padding: 20px; }
     .portfolio-detail-art i { max-width: 90px; text-align: right; }
     .portfolio-detail-section { padding: 37px 0; }
-    .portfolio-detail-columns, .portfolio-feature-grid { grid-template-columns: 1fr; }
+    .portfolio-detail-columns, .portfolio-detail-stack, .portfolio-feature-grid { grid-template-columns: 1fr; }
     .portfolio-related-section { padding: 48px 0 55px; }
 }
 

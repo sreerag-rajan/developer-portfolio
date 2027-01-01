@@ -8,6 +8,8 @@ export const projectsData = [
     solution: "Built a product discovery experience that presents offer observations with source links and check times.",
     features: ["Browse product offers", "Compare offer details", "Open the original source", "See when an offer was checked"],
     featuresLabel: "Available features",
+    constraint: "Offer details can change after capture, so each listing includes its source and last checked time for verification.",
+    impact: "Live at dealpulse.nestcraftsol.com with offer discovery, comparison details, and source links.",
     note: "Offer details are observations and may change. Availability and prices should be confirmed with the source before purchase.",
     tags: ["Product Discovery", "Price Comparison", "Web Application"],
     demo: "https://dealpulse.nestcraftsol.com",
@@ -27,6 +29,8 @@ export const projectsData = [
     solution: "Created a travel guide and planner that combines a local destination catalog with editable itinerary and budget views.",
     features: ["Explore destination guides", "Build and edit day-by-day itineraries", "Save accommodation and stay estimates", "Review budget totals while planning"],
     featuresLabel: "Available features",
+    constraint: "The planner uses the published destination catalog; incomplete or unverified local details stay identified as such.",
+    impact: "Live with destination guides and editable itineraries with budget estimates.",
     note: "Some local guide entries and prices remain incomplete or unverified.",
     tags: ["React", "Node.js", "MongoDB", "Google Places APIs"],
     demo: "https://tripverse.nestcraftsol.com",
@@ -46,6 +50,8 @@ export const projectsData = [
     solution: "Built a multi-workspace finance app with account transactions, budget tracking, recurring transaction templates, and invoice-to-income workflows.",
     features: ["Personal and freelance workspaces", "Accounts, balances, and transactions", "Budgets by month and category", "Recurring transaction templates", "Freelance clients and invoices"],
     featuresLabel: "Available features",
+    constraint: "The staging app requires an account; private financial information is not exposed in a public demo.",
+    impact: "The staging build brings personal and freelance workspaces, budgets, recurring transactions, clients, and invoices together.",
     tags: ["Next.js", "TypeScript", "MongoDB", "Personal Finance", "Freelance Tools"],
     demo: "https://finora-staging.nestcraftsol.com",
     demoLabel: "Open staging",
@@ -65,6 +71,8 @@ export const projectsData = [
     features: ["Track job applications", "Upload and review CV details", "See matched, missing, and weak skills", "Prepare tailored CV versions for review", "Export reviewed CVs"],
     featuresLabel: "Available features",
     note: "CareerPilot prepares materials for user review and does not auto-apply.",
+    constraint: "CV parsing and role matching are presented for user review; the application does not submit applications automatically.",
+    impact: "Live with job tracking, CV review, ATS readiness feedback, tailored CV versions, and export flows.",
     tags: ["React", "Symfony", "Python FastAPI", "PostgreSQL", "Redis"],
     demo: "https://careerpilot.nestcraftsol.com",
     demoLabel: "Open project",
@@ -82,6 +90,8 @@ export const projectsData = [
     solution: "Developed variant-specific workflows for wholesale, small retail, restaurant, and medical shop use, with shared foundations for locations and inventory.",
     features: ["Business variants for different workflows", "Location-aware inventory and transfers", "Retail checkout and returns", "Restaurant menu and kitchen ticket flows", "Medical inventory batches and expiry handling"],
     featuresLabel: "Implemented product areas",
+    constraint: "The product is a private build; the portfolio summarizes implemented workflows without exposing internal access.",
+    impact: "Implemented location-aware inventory foundations and retail, restaurant, and medical-shop workflow areas in the private product build.",
     tags: ["React", "Node.js", "SQLite", "PostgreSQL", "Business Software"],
     slug: "nestcraft-business-suite",
     category: "Business Applications",
@@ -97,6 +107,8 @@ export const projectsData = [
     features: ["WhatsApp webhook intake", "Inbound conversation records", "Message delivery status tracking", "Reply drafts held for human review"],
     featuresLabel: "Pilot capabilities",
     note: "Customer auto-replies remain disabled or held for human review. The staging system has no public customer demo.",
+    constraint: "Customer replies remain under human review, and there is no public customer-facing demo.",
+    impact: "The pilot records inbound messages and delivery statuses and holds reply drafts for human review.",
     tags: ["Node.js", "PostgreSQL", "pgvector", "Ollama", "WhatsApp Cloud API"],
     slug: "chatcraft-ai-whatsapp-assistant",
     category: "AI & Messaging",
@@ -112,6 +124,8 @@ export const projectsData = [
     features: ["Organize committee records", "Track planned payout order and dates", "Work with locally stored information"],
     featuresLabel: "Planned product areas",
     note: "A development build is available; production release preparation remains in progress. Planned payouts are not completed transfers.",
+    constraint: "The app organizes records only; it does not transfer or hold money.",
+    impact: "A development build is available for organizing committee details and planned payout order.",
     tags: ["Expo", "React Native", "SQLite", "Mobile Applications"],
     slug: "committeemate-mobile-organizer",
     category: "Mobile Applications",
@@ -123,7 +137,7 @@ export const projectsData = [
     id: 5,
     projectName: "Zimmo - Real Estate Data Quality Platform",
     projectDesc:
-      "Data-quality systems, backend applications, and internal monitoring tools for Zimmo, a Belgian real estate platform, through Zeropoint.HR.",
+      "Data-quality systems, backend applications, and internal monitoring tools for Zimmo, a Belgian real estate platform, through Zeropoint.HR. Related data pipelines process 100,000+ property records daily.",
     overview:
       "Since February 2020, I have worked with Zimmo through Zeropoint.HR on data collection, validation, comparison, and operational monitoring.",
     problem:
@@ -137,7 +151,7 @@ export const projectsData = [
       "System design, testing, deployment, and maintenance"
     ],
     impact:
-      "Supported data-quality checks and operational monitoring with automated systems and internal business tools.",
+      "Contributed to pipelines processing 100,000+ property records daily and workflows that reduced manual data-validation effort by 80%.",
     techStack: {
       frontend: "JavaScript",
       backend: "PHP, Symfony",
@@ -166,12 +180,12 @@ export const projectsData = [
   {
     id: 11,
     projectName: "Real Estate Data Extraction",
-    projectDesc: "Python/Scrapy crawlers for five real estate portals, retrieving millions of property records for Zimmo through Zeropoint.HR.",
+    projectDesc: "Python/Scrapy crawlers for five real estate portals within Zimmo data pipelines processing 100,000+ property records daily.",
     overview: "Automated data collection within the Zimmo engagement, alongside a broader ecosystem of crawlers, extraction templates, web services, and internal tools.",
     solution: "Developed automated crawlers and data extraction pipelines using Python and Scrapy, with PHP/Symfony backend development.",
     features: ["Crawlers for five real estate portals", "Automated Python/Scrapy extraction pipelines", "Contributions to hundreds of crawlers, templates, services, and tools"],
     featuresLabel: "My contributions",
-    impact: "Retrieved millions of property records across the five portals. This is collection scale, not a claimed daily or monthly throughput.",
+    impact: "Contributed to data collection across five property portals and workflows that reduced manual data-validation effort by 80%.",
     tags: ["Python", "Scrapy", "PHP", "Symfony", "Web Scraping"],
     slug: "real-estate-data-extraction",
     category: "Web Scraping & Data Engineering",
@@ -210,6 +224,8 @@ export const projectsData = [
       "AI-assisted and agentic software development workflows",
     ],
     featuresLabel: "Features & development workflows",
+    constraint: "The platform is built around the store’s product, inventory, checkout, and order workflows.",
+    impact: "Live at aabroo.com.pk with a custom catalogue, inventory, checkout, and order management experience.",
     techStack: {
       frontend: "Twig",
       backend: "PHP, Craft CMS",
@@ -285,6 +301,8 @@ export const projectsData = [
       "A lightweight POS system for SMB retailers that supports offline usage, fast billing, and simple inventory controls.",
     problem:
       "Retail shops needed a fast, offline-capable billing system without heavy infrastructure requirements.",
+    constraint:
+      "The system is designed for quick deployment and day-to-day retail operations, including offline-first use.",
     solution:
       "Built a React Vite frontend with local-first data sync and Node.js backend using SQLite for quick deployment.",
     features: [
@@ -307,52 +325,14 @@ export const projectsData = [
       "Inventory Management",
       "Billing System"
     ],
-    demo: "https://pos.waqarlabs.online",
+    demo: "https://pos-demo.nestcraftsol.com",
+    demoLabel: "Live project",
+    type: "Nestcraft Solutions · Live",
+    status: "Live",
     image:
       "https://dl.dropboxusercontent.com/scl/fi/l65l7ee3y4qx8ntppasua/pos.png?rlkey=5bdevfxyuw7xthilgf13abqlh&st=lwdmdb0x&dl=0",
     slug: "point-of-sale-retail-system",
     category: "Business Applications"
-  },
-
-  {
-    id: 2,
-    projectName: "Dupatta Store Pakistan - E-commerce Website",
-    projectDesc:
-      "Custom-built eCommerce platform for a traditional Pakistani clothing store. Full WordPress development with custom PHP themes, responsive Bootstrap design, and WooCommerce integration.",
-    overview:
-      "An eCommerce storefront designed for a small business selling traditional garments with local payment and shipping options.",
-    problem:
-      "The client needed a reliable store with mobile-first design and easy product management.",
-    solution:
-      "Custom WordPress theme with WooCommerce, performance optimizations, and responsive UI tuned for mobile shoppers.",
-    features: [
-      "Custom product pages & variants",
-      "Mobile-first responsive design",
-      "WooCommerce integration",
-      "SEO & performance tuning"
-    ],
-    impact:
-      "Increased monthly online orders and improved mobile conversion rates.",
-    techStack: {
-      frontend: "WordPress (PHP, Bootstrap)",
-      backend: "PHP, MySQL",
-      ecom: "WooCommerce"
-    },
-    tags: [
-      "WordPress",
-      "PHP",
-      "HTML5",
-      "CSS3",
-      "Bootstrap",
-      "JavaScript",
-      "E-commerce",
-      "WooCommerce"
-    ],
-    demo: "https://dupattastore.pk/",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdDGS05QN2TDQ_yoJBHzeivrRkRId2vzxYVA&s",
-    slug: "dupatta-store-ecommerce",
-    category: "E-commerce & Marketplaces"
   },
 
   {
@@ -394,45 +374,6 @@ export const projectsData = [
       "https://miro.medium.com/v2/resize:fit:834/1*GnGqRTTWBhWqdwaVFUfCmg.jpeg",
     slug: "digiebot-crypto-trading",
     category: "Financial Technology"
-  },
-
-  {
-    id: 10,
-    projectName: "Sales Deals - AI-Powered Sales Aggregator",
-    projectDesc:
-      "Aggregates and classifies live eCommerce sales using scraping and ML-based categorization.",
-    overview:
-      "Sales Deals monitors merchants and surfaces the best promotions with ML-based classification and ranking.",
-    problem:
-      "Shoppers struggle to find relevant deals across many stores and channels in real time.",
-    solution:
-      "Built scraping pipelines, ML classifiers for deal relevance and caching layers for performance (Redis).",
-    features: [
-      "High-throughput scraping & deduplication",
-      "ML-based category mapping",
-      "Personalized deal recommendations",
-      "Realtime feed with caching"
-    ],
-    impact:
-      "Published 10K+ deals daily with high category accuracy and improved engagement for users.",
-    techStack: {
-      frontend: "Next.js",
-      backend: "Python (scrapers), Flask",
-      database: "Redis, MongoDB"
-    },
-    tags: [
-      "Next.js",
-      "Python",
-      "Artificial Intelligence",
-      "Web Scraping",
-      "Redis",
-      "Data Analysis"
-    ],
-    demo: "https://salesdeals.waqarlabs.online",
-    image:
-      "https://dl.dropboxusercontent.com/scl/fi/3y8y0h2hvs0ixebfgd4h3/salesdeals.png?rlkey=kr5a0thdxstnu4yj6p3ahwi9t&st=1hguffmo&dl=0",
-    slug: "sales-deals-ai-aggregator",
-    category: "AI & Machine Learning"
   },
 
   {

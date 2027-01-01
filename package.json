@@ -33,6 +33,7 @@
     "deploy": "gh-pages -d build",
     "start": "react-scripts --openssl-legacy-provider start",
     "build": "react-scripts --openssl-legacy-provider build",
+    "postbuild": "node scripts/prerender.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -40,6 +41,39 @@
     "extends": [
       "react-app",
       "react-app/jest"
+    ]
+  },
+  "devDependencies": {
+    "react-snap": "^1.23.0"
+  },
+  "reactSnap": {
+    "include": [
+      "/",
+      "/projects",
+      "/projects/dealpulse-offer-discovery",
+      "/projects/tripverse-travel-planner",
+      "/projects/finora-personal-freelance-finance",
+      "/projects/careerpilot-job-search-workspace",
+      "/projects/nestcraft-business-suite",
+      "/projects/chatcraft-ai-whatsapp-assistant",
+      "/projects/committeemate-mobile-organizer",
+      "/projects/zimmo-real-estate-data-quality",
+      "/projects/real-estate-data-extraction",
+      "/projects/laravel-shopify-integration",
+      "/projects/aabroo-custom-ecommerce-platform",
+      "/projects/custom-craft-cms-website",
+      "/projects/newshub-ai-news-platform",
+      "/projects/point-of-sale-retail-system",
+      "/projects/digiebot-crypto-trading",
+      "/projects/weather-app-react",
+      "/projects/forex-converter-react",
+      "/projects/my-better-deals-mobile-app"
+    ],
+    "crawl": true,
+    "skipThirdPartyRequests": false,
+    "puppeteerArgs": [
+      "--no-sandbox",
+      "--disable-setuid-sandbox"
     ]
   },
   "browserslist": {
